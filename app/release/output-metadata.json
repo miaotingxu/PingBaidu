@@ -12,8 +12,8 @@
       "filters": [],
       "attributes": [],
       "versionCode": 1,
-      "versionName": "1.0",
-      "outputFile": "app-release.apk"
+      "versionName": "1.0.0",
+      "outputFile": "PingBaidu_1.0.0_20260324.apk"
     }
   ],
   "elementType": "File"
